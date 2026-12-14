@@ -45,7 +45,8 @@ local SCRIPTS = {
     ["Banana Hub"] = [[
         repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
         getgenv().Key = "4b762e8f5b1a50786aee5b6e"
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaHub.lua"))()
+        getgenv().__BANANA_SCRIPT_ROUTE = "mainbf"
+        return loadstring(game:HttpGet("https://banana-hub.xyz/loader/banana.lua"))()
     ]],
     ["Kaitun Banana"] = [[
 repeat wait() until game:IsLoaded() and game.Players.LocalPlayer 
